@@ -17,7 +17,7 @@ export function getUser(): UserInput | null {
 export function saveUser(name: string): UserInput {
   const color = getUser()?.color ?? COLORS[Math.floor(Math.random() * COLORS.length)]!;
   const user = { name: name.trim().slice(0, 40), color };
-  localStorage.setItem(USER_KEY, JSON.stringify(user));
+  safeSet(USER_KEY, JSON.stringify(user));
   return user;
 }
 
@@ -37,7 +37,16 @@ export function getRecentBoards(): RecentBoard[] {
 
 export function rememberBoard(id: string, name: string) {
   const list = [{ id, name, at: Date.now() }, ...getRecentBoards().filter((b) => b.id !== id)].slice(0, 8);
-  localStorage.setItem(RECENT_KEY, JSON.stringify(list));
+  safeSet(RECENT_KEY, JSON.stringify(list));
+}
+
+/** Alguns navegadores (aba anônima, iframe isolado) recusam o localStorage. */
+function safeSet(key: string, value: string) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    // sem armazenamento local: o app continua funcionando, só não lembra
+  }
 }
 
 export function initials(name: string) {
