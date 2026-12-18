@@ -1,0 +1,24 @@
+{
+  "name": "quadro-vivo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Quadro de tarefas colaborativo em tempo real (React + Fastify + Socket.IO)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,web -c blue,green \"npm run dev -w @quadro-vivo/server\" \"npm run dev -w @quadro-vivo/web\"",
+    "build": "npm run build -w @quadro-vivo/web && npm run build -w @quadro-vivo/server",
+    "start": "npm run start -w @quadro-vivo/server",
+    "test": "npm test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
