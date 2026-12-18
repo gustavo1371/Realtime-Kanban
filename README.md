@@ -59,6 +59,15 @@ docker build -t realtime-kanban .
 docker run -p 3001:3001 -v realtime-kanban-data:/data realtime-kanban
 ```
 
+### Deploy no Render (grátis)
+
+O repositório já tem um [`render.yaml`](render.yaml). No [Render](https://render.com), clique em **New > Blueprint**, escolha este repositório e confirme. O Render roda `npm ci && npm run build`, sobe com `npm start` e dá um endereço `https://realtime-kanban-xxxx.onrender.com`.
+
+No plano gratuito:
+
+- O serviço dorme depois de 15 minutos sem acesso e leva cerca de 1 minuto para acordar no próximo acesso.
+- O disco não é permanente, então os quadros somem quando o serviço dorme ou reinicia. Para guardar de verdade, o caminho é trocar o SQLite por PostgreSQL (veja Próximos passos).
+
 ### Testes
 
 ```bash
@@ -118,7 +127,6 @@ realtime-kanban/
 - Limite de requisições por conexão.
 - Desfazer (Ctrl+Z) e histórico de alterações do cartão.
 - Testes de ponta a ponta no navegador com Playwright (incluindo o arrastar com mouse).
-- Deploy público.
 
 ## Licença
 

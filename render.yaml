@@ -1,0 +1,20 @@
+# Blueprint do Render: cria o serviço web gratuito a partir deste repositório.
+# No painel do Render: New > Blueprint > escolha este repositório.
+services:
+  - type: web
+    name: realtime-kanban
+    runtime: node
+    plan: free
+    region: oregon
+    branch: main
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # No plano gratuito o disco não é permanente: o banco SQLite
+      # volta vazio quando o serviço dorme ou reinicia.
+      - key: DATABASE_PATH
+        value: /tmp/realtime-kanban.db
