@@ -5,7 +5,7 @@ import { buildApp } from "./app";
 const here = dirname(fileURLToPath(import.meta.url));
 const port = Number(process.env.PORT ?? 3001);
 const host = process.env.HOST ?? "0.0.0.0";
-const dbPath = process.env.DATABASE_PATH ?? resolve(here, "../data/quadro-vivo.db");
+const dbPath = process.env.DATABASE_PATH ?? resolve(here, "../data/realtime-kanban.db");
 
 const { app, close } = buildApp({
   dbPath,

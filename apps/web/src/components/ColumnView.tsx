@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useDroppable } from "@dnd-kit/core";
 import { SortableContext, verticalListSortingStrategy } from "@dnd-kit/sortable";
-import type { Card, Column, PresenceUser } from "@quadro-vivo/shared";
+import type { Card, Column, PresenceUser } from "@realtime-kanban/shared";
 import { AddForm } from "./AddForm";
 import { CardItem } from "./CardItem";
 

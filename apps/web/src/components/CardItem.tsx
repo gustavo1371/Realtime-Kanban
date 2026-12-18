@@ -1,6 +1,6 @@
 import { useSortable } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
-import type { Card, PresenceUser } from "@quadro-vivo/shared";
+import type { Card, PresenceUser } from "@realtime-kanban/shared";
 import { Avatar } from "./Avatar";
 
 interface Props {

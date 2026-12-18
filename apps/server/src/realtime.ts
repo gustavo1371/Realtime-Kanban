@@ -14,7 +14,7 @@ import {
   type ClientToServerEvents,
   type PresenceUser,
   type ServerToClientEvents,
-} from "@quadro-vivo/shared";
+} from "@realtime-kanban/shared";
 import { ConflictError, NotFoundError, type Repo } from "./repo";
 
 interface SocketData {

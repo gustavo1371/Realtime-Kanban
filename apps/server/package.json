@@ -1,5 +1,5 @@
 {
-  "name": "@quadro-vivo/server",
+  "name": "@realtime-kanban/server",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@fastify/static": "^11.0.0",
-    "@quadro-vivo/shared": "^0.1.0",
+    "@realtime-kanban/shared": "^0.1.0",
     "better-sqlite3": "^13.2.0",
     "drizzle-orm": "^0.45.4",
     "fastify": "^5.12.10",

@@ -1,7 +1,7 @@
-import type { UserInput } from "@quadro-vivo/shared";
+import type { UserInput } from "@realtime-kanban/shared";
 
-const USER_KEY = "qv:user";
-const RECENT_KEY = "qv:recent";
+const USER_KEY = "rk:user";
+const RECENT_KEY = "rk:recent";
 
 export const COLORS = ["#4f46e5", "#db2777", "#059669", "#d97706", "#0284c7", "#7c3aed", "#dc2626", "#0d9488"];
 

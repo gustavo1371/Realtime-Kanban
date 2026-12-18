@@ -1,5 +1,5 @@
 {
-  "name": "@quadro-vivo/shared",
+  "name": "@realtime-kanban/shared",
   "version": "0.1.0",
   "private": true,
   "type": "module",

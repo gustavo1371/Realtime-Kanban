@@ -2,7 +2,7 @@ import Fastify, { type FastifyInstance } from "fastify";
 import fastifyStatic from "@fastify/static";
 import { existsSync } from "node:fs";
 import { Server } from "socket.io";
-import { createBoardSchema } from "@quadro-vivo/shared";
+import { createBoardSchema } from "@realtime-kanban/shared";
 import { createDb } from "./db/client";
 import { registerRealtime, type IoServer } from "./realtime";
 import { Repo } from "./repo";

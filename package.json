@@ -1,5 +1,5 @@
 {
-  "name": "quadro-vivo",
+  "name": "realtime-kanban",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -9,9 +9,9 @@
     "apps/*"
   ],
   "scripts": {
-    "dev": "concurrently -n server,web -c blue,green \"npm run dev -w @quadro-vivo/server\" \"npm run dev -w @quadro-vivo/web\"",
-    "build": "npm run build -w @quadro-vivo/web && npm run build -w @quadro-vivo/server",
-    "start": "npm run start -w @quadro-vivo/server",
+    "dev": "concurrently -n server,web -c blue,green \"npm run dev -w @realtime-kanban/server\" \"npm run dev -w @realtime-kanban/web\"",
+    "build": "npm run build -w @realtime-kanban/web && npm run build -w @realtime-kanban/server",
+    "start": "npm run start -w @realtime-kanban/server",
     "test": "npm test --workspaces --if-present",
     "typecheck": "npm run typecheck --workspaces --if-present"
   },

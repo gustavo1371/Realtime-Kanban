@@ -9,7 +9,7 @@ import {
   type BoardSnapshot,
   type Card,
   type Column,
-} from "@quadro-vivo/shared";
+} from "@realtime-kanban/shared";
 import type { Db } from "./db/client";
 import { boards, cards, columns } from "./db/schema";
 

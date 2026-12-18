@@ -11,7 +11,7 @@ export function NameGate({ onSave }: { onSave: (name: string) => void }) {
           if (name.trim()) onSave(name);
         }}
       >
-        <h1 className="text-xl font-semibold">Bem-vindo ao Quadro Vivo</h1>
+        <h1 className="text-xl font-semibold">Bem-vindo ao Realtime Kanban</h1>
         <p className="mt-1 text-sm text-slate-500">Como você quer aparecer para as outras pessoas do quadro?</p>
         <label className="mt-4 block text-sm font-medium" htmlFor="name">
           Seu nome

@@ -14,7 +14,7 @@ import type {
   ClientToServerEvents,
   PresenceUser,
   ServerToClientEvents,
-} from "@quadro-vivo/shared";
+} from "@realtime-kanban/shared";
 import { App } from "../src/App";
 
 const URL = "http://127.0.0.1:3999";
@@ -42,7 +42,7 @@ it("duas pessoas no mesmo quadro veem as mudanças uma da outra na hora", async 
   const board = (await res.json()) as { id: string };
 
   // Aba da Ana: a tela React de verdade
-  localStorage.setItem("qv:user", JSON.stringify({ name: "Ana", color: "#4f46e5" }));
+  localStorage.setItem("rk:user", JSON.stringify({ name: "Ana", color: "#4f46e5" }));
   window.history.pushState(null, "", `/b/${board.id}`);
   render(<App />);
   expect(await screen.findByRole("heading", { name: "Sprint de teste" })).toBeTruthy();

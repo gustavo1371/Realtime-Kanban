@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { evenPositions, gapTooSmall, positionAt } from "@quadro-vivo/shared";
+import { evenPositions, gapTooSmall, positionAt } from "@realtime-kanban/shared";
 
 describe("positionAt", () => {
   it("lista vazia começa em 1000", () => expect(positionAt([], 0)).toBe(1000));

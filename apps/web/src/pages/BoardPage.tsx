@@ -12,7 +12,7 @@ import {
   type DragStartEvent,
 } from "@dnd-kit/core";
 import { sortableKeyboardCoordinates } from "@dnd-kit/sortable";
-import { positionAt, type PresenceUser, type UserInput } from "@quadro-vivo/shared";
+import { positionAt, type PresenceUser, type UserInput } from "@realtime-kanban/shared";
 import { AddForm } from "../components/AddForm";
 import { Avatar } from "../components/Avatar";
 import { CardItem } from "../components/CardItem";
@@ -51,7 +51,7 @@ export function BoardPage({ boardId, user, navigate }: Props) {
   useEffect(() => {
     if (board) {
       rememberBoard(board.id, board.name);
-      document.title = `${board.name} · Quadro Vivo`;
+      document.title = `${board.name} · Realtime Kanban`;
     }
   }, [board]);
 

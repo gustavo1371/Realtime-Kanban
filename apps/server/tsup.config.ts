@@ -6,5 +6,5 @@ export default defineConfig({
   target: "node22",
   clean: true,
   // O pacote compartilhado é TypeScript puro: entra no bundle.
-  noExternal: ["@quadro-vivo/shared"],
+  noExternal: ["@realtime-kanban/shared"],
 });

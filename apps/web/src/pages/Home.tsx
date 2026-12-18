@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { UserInput } from "@quadro-vivo/shared";
+import type { UserInput } from "@realtime-kanban/shared";
 import { createBoard } from "../lib/api";
 import { getRecentBoards, rememberBoard } from "../lib/user";
 

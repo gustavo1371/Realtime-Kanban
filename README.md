@@ -1,4 +1,4 @@
-# Quadro Vivo
+# Realtime Kanban
 
 Quadro de tarefas (estilo Kanban) colaborativo **em tempo real**. Várias pessoas abrem o mesmo quadro pelo link, criam colunas e cartões, arrastam cartões entre colunas e veem as mudanças umas das outras na hora, sem recarregar a página.
 
@@ -50,13 +50,13 @@ npm run build
 npm start
 ```
 
-Tudo fica em http://localhost:3001 (o servidor entrega o front já compilado). O banco fica em `apps/server/data/quadro-vivo.db`. Variáveis em [`.env.example`](.env.example).
+Tudo fica em http://localhost:3001 (o servidor entrega o front já compilado). O banco fica em `apps/server/data/realtime-kanban.db`. Variáveis em [`.env.example`](.env.example).
 
 ### Docker
 
 ```bash
-docker build -t quadro-vivo .
-docker run -p 3001:3001 -v quadro-vivo-data:/data quadro-vivo
+docker build -t realtime-kanban .
+docker run -p 3001:3001 -v realtime-kanban-data:/data realtime-kanban
 ```
 
 ### Testes
@@ -88,7 +88,7 @@ npm run typecheck # checagem de tipos em todos os pacotes
 ## Estrutura
 
 ```
-quadro-vivo/
+realtime-kanban/
 ├── packages/shared/      # tipos dos eventos, esquemas zod e cálculo de posição
 ├── apps/server/          # Fastify + Socket.IO + Drizzle/SQLite
 │   ├── src/repo.ts       # regras de banco: ordem, versão, renumeração

@@ -8,7 +8,7 @@ import type {
   Column,
   PresenceUser,
   ServerToClientEvents,
-} from "@quadro-vivo/shared";
+} from "@realtime-kanban/shared";
 import { buildApp, type App } from "../src/app";
 
 type Client = Socket<ServerToClientEvents, ClientToServerEvents>;

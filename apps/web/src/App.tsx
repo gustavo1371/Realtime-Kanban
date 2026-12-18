@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import type { UserInput } from "@quadro-vivo/shared";
+import type { UserInput } from "@realtime-kanban/shared";
 import { NameGate } from "./components/NameGate";
 import { BoardPage } from "./pages/BoardPage";
 import { Home } from "./pages/Home";

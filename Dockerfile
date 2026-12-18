@@ -12,7 +12,7 @@ RUN npm run build && npm prune --omit=dev
 # ---- imagem final: só o necessário para rodar ----
 FROM node:22-slim
 WORKDIR /app
-ENV NODE_ENV=production PORT=3001 DATABASE_PATH=/data/quadro-vivo.db
+ENV NODE_ENV=production PORT=3001 DATABASE_PATH=/data/realtime-kanban.db
 COPY --from=build /app/package.json ./
 COPY --from=build /app/node_modules ./node_modules
 COPY --from=build /app/apps/server/package.json ./apps/server/

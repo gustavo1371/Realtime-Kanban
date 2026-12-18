@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { MAX_DESCRIPTION, type Card, type PresenceUser } from "@quadro-vivo/shared";
+import { MAX_DESCRIPTION, type Card, type PresenceUser } from "@realtime-kanban/shared";
 import { Avatar } from "./Avatar";
 
 interface Props {

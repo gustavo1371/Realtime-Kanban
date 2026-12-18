@@ -1,4 +1,4 @@
-import type { Board } from "@quadro-vivo/shared";
+import type { Board } from "@realtime-kanban/shared";
 
 export async function createBoard(name: string): Promise<Board> {
   const res = await fetch("/api/boards", {

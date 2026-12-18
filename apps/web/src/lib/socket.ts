@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef } from "react";
 import { io, type Socket } from "socket.io-client";
-import type { Ack, ClientToServerEvents, ServerToClientEvents, UserInput } from "@quadro-vivo/shared";
+import type { Ack, ClientToServerEvents, ServerToClientEvents, UserInput } from "@realtime-kanban/shared";
 import { useBoard } from "../store/board";
 
 type BoardSocket = Socket<ServerToClientEvents, ClientToServerEvents>;

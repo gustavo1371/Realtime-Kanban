@@ -1,5 +1,5 @@
 import { create } from "zustand";
-import type { Board, BoardSnapshot, Card, Column, PresenceUser } from "@quadro-vivo/shared";
+import type { Board, BoardSnapshot, Card, Column, PresenceUser } from "@realtime-kanban/shared";
 
 export type Status = "connecting" | "online" | "offline" | "error";
 
